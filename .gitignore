@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+DerivedData/
+*.app/
+*.zip
+*.xcuserstate
+
+Links.tsv
+.env*
+*.log
+*.dSYM/

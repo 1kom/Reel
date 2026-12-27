@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Reel</string>
+<key>CFBundleExecutable</key><string>Reel</string>
+<key>CFBundleIdentifier</key><string>local.reel.mediaeditor</string>
+<key>CFBundleIconFile</key><string>Reel.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>LSMinimumSystemVersion</key><string>27.0</string>
+<key>CFBundleLocalizations</key><array><string>de</string><string>en</string></array>
+<key>CFBundleDocumentTypes</key><array><dict>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>LSItemContentTypes</key><array><string>public.movie</string><string>public.video</string></array>
+</dict></array>
+</dict></plist>
